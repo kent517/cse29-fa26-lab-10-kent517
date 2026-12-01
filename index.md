@@ -1,3 +1,6 @@
 **peepeepoopoo**
 
-[Link]([http://(https://kent517.github.io/cse29-fa26-lab-10-kent517/data.html))
+[Link](data.md)
+
+awesome picture:
+![Image](./2ovzok74v6wg1.png)
